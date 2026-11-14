@@ -878,6 +878,40 @@ img {
     box-shadow: 0 4px 15px rgba(0,0,0,0.1);
 }
 
+/* Contact details (redesigned) */
+.contact-title { text-align: right; margin-bottom: var(--spacing-sm); }
+.contact-title::after { margin: var(--spacing-sm) 0 0; }
+.contact-name { font-size: 1.2rem; font-weight: 600; color: var(--clr-accent-rust); margin-bottom: var(--spacing-md); }
+.contact-actions { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--spacing-md); }
+.contact-action {
+    display: flex; align-items: center; gap: 0.8rem;
+    padding: 1rem 1.2rem; border-radius: 12px;
+    background: var(--clr-bg-cream); color: var(--clr-text-main);
+    text-decoration: none; border: 2px solid transparent;
+    transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+.contact-action:hover, .contact-action:focus-visible {
+    transform: translateY(-3px); border-color: var(--clr-cta-teal);
+    box-shadow: 0 6px 18px rgba(64,58,53,0.12);
+}
+.contact-action-icon { font-size: 1.6rem; line-height: 1; }
+.contact-action > span:last-child { display: flex; flex-direction: column; min-width: 0; }
+.contact-action strong { color: var(--clr-cta-teal); font-size: 1.05rem; }
+.contact-action span span { font-size: 0.95rem; overflow-wrap: anywhere; }
+.contact-info-map { max-width: 900px; margin: 0 auto; }
+@media (max-width: 600px) {
+    .contact-actions { grid-template-columns: 1fr; }
+    .contact-form-wrapper, .contact-info-map { min-width: 0; padding: var(--spacing-lg); }
+}
+
+/* Meeting highlight */
+.detail-highlight {
+    font-size: 1.25rem; font-weight: 700; line-height: 1.5;
+    color: var(--clr-cta-teal); margin: var(--spacing-md) 0;
+    padding: 0.8rem 1rem; background: #f9f4ed;
+    border-right: 4px solid var(--clr-accent-rust); border-radius: 8px;
+}
+
 /* Footer */
 .site-footer {
     background-color: var(--clr-primary-green);
@@ -936,6 +970,7 @@ img {
 
 .waze-widget-icon {
     background-color: #33ccff !important;
+    overflow: hidden;
     color: #fff !important;
 }
 
