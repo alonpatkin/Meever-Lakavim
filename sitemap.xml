@@ -1,10 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- SEO TODO: כשעוברים לדומיין הקבוע, החליפו את הכתובת ל-loc בדומיין החדש -->
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://erezhor.github.io/sigal_mever_lakavim/</loc>
-    <lastmod>2026-08-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://www.meever-lakavim.co.il/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://www.meever-lakavim.co.il/images/og-image.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.meever-lakavim.co.il/images/1.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://www.meever-lakavim.co.il/images/4.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://www.meever-lakavim.co.il/images/101.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://www.meever-lakavim.co.il/images/10.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://www.meever-lakavim.co.il/images/3.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://www.meever-lakavim.co.il/images/100.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://www.meever-lakavim.co.il/images/104.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://www.meever-lakavim.co.il/images/117.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://www.meever-lakavim.co.il/images/150.jpeg</image:loc></image:image>
   </url>
 </urlset>

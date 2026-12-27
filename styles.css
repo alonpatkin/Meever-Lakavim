@@ -1215,3 +1215,11 @@ body.highlight-links a, body.highlight-links button {
     }
 }
 
+
+.footer-nap {
+    font-weight: 600;
+}
+
+.footer-nap a {
+    color: inherit;
+}
